@@ -1,1 +1,1 @@
-Welcome to the Platform wiki!
+Welcome to the Platform wiki! For more , visit Modules page 
